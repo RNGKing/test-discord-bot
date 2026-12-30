@@ -1,0 +1,9 @@
+[package]
+name = "hello-discord-bot"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+anyhow = "1.0.105"
+poise = "0.7.1"
+tokio = { version = "1.55.1", features = ["full"] }
